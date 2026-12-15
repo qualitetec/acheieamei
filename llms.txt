@@ -1,6 +1,27 @@
 # Achei & Amei
 
-> Vitrine de achadinhos úteis (cozinha, organização, eletrônicos e beleza) com nota alta e milhares de avaliações, com links de afiliado para Amazon, Mercado Livre e Shopee. Público: Brasil, pt-BR.
+> Site brasileiro (pt-BR) de achadinhos úteis (cozinha, organização, eletrônicos e beleza) com nota alta e milhares de avaliações, guias práticos e links de afiliado para Amazon, Mercado Livre e Shopee. Não mostra preços; as características vêm do anúncio do fabricante.
+
+## Guias
+
+- [Presentes úteis para amigo secreto: 12 ideias que todo mundo usa](https://acheieamei.shop/guias/presentes-uteis-amigo-secreto/): Ideias de presentes úteis para amigo secreto e Natal, separadas por perfil: quem cozinha, quem ama organização, quem curte tecnologia e quem gosta de se cuidar.
+- [Pote hermético de vidro ou de plástico: qual escolher?](https://acheieamei.shop/guias/pote-hermetico-vidro-ou-plastico/): Vidro ou plástico? Compare peso, durabilidade, micro-ondas, cheiro e preço e veja qual tipo de pote hermético combina com o seu uso.
+- [Pele sensibilizada: o que é, sinais e como cuidar no dia a dia](https://acheieamei.shop/guias/pele-sensibilizada-como-cuidar/): Vermelhidão, ardor e descamação? Saiba o que deixa a pele sensibilizada, como montar uma rotina suave e quando procurar um dermatologista.
+- [Para que serve um mixer 3 em 1 (e quando ele substitui o liquidificador)](https://acheieamei.shop/guias/para-que-serve-mixer-3-em-1/): Sopa na panela, vitamina, papinha, maionese, chantilly e alimentos picados: veja o que dá para fazer com um mixer 3 em 1 e os cuidados para ele durar.
+- [Filtro de linha protege contra raio? Entenda o que ele faz e o que não faz](https://acheieamei.shop/guias/filtro-de-linha-protege-contra-raio/): Diferença entre régua, filtro de linha com proteção, DPS, estabilizador e nobreak, e o que fazer para proteger TV e computador em dia de tempestade.
+- [Como organizar uma cozinha pequena: 7 ideias que liberam espaço](https://acheieamei.shop/guias/como-organizar-cozinha-pequena/): Bancada sempre cheia? Veja 7 ideias para organizar uma cozinha pequena: usar a altura, padronizar potes, escolher eletrodomésticos multiuso e mais.
+- [Como organizar a área de serviço e a lavanderia pequena](https://acheieamei.shop/guias/como-organizar-area-de-servico/): Ideias simples para organizar a área de serviço: tirar vassouras do chão, usar a parede, separar produtos de limpeza e ganhar espaço em lavanderia pequena.
+- [Como organizar a geladeira: guia prático para a comida durar mais](https://acheieamei.shop/guias/como-organizar-a-geladeira/): Onde guardar cada alimento, que potes e organizadores usar e os erros que fazem a comida estragar antes da hora. Guia simples para organizar a geladeira.
+- [Como limpar a sanduicheira sem estragar o antiaderente](https://acheieamei.shop/guias/como-limpar-sanduicheira/): Passo a passo para limpar a sanduicheira, tirar queijo grudado sem riscar a chapa e o que observar na hora de escolher uma nova.
+- [Como hidratar cabelo ressecado em casa: passo a passo e cronograma](https://acheieamei.shop/guias/como-hidratar-cabelo-ressecado/): Passo a passo para hidratar o cabelo ressecado em casa, a diferença entre hidratação, nutrição e reconstrução e hábitos que evitam o ressecamento.
+- [Como escolher um fone Bluetooth bom e barato: o que realmente importa](https://acheieamei.shop/guias/como-escolher-fone-bluetooth/): Bateria, resistência à água (IPX), microfone, encaixe e app: entenda as especificações de um fone sem fio e escolha sem gastar à toa.
+
+## Categorias
+
+- [Achadinhos de cozinha](https://acheieamei.shop/categoria/cozinha/): Achadinhos de cozinha com nota alta: potes herméticos, tigelas de inox, sanduicheira e mixer 3 em 1, com links para Amazon, Mercado Livre e Shopee.
+- [Organização da casa](https://acheieamei.shop/categoria/organizacao/): Organizadores com milhares de avaliações para geladeira, armário, bancada e área de serviço. Compare na Amazon, Mercado Livre e Shopee.
+- [Eletrônicos úteis](https://acheieamei.shop/categoria/eletronicos/): Eletrônicos bem avaliados para o dia a dia: fone Bluetooth com bateria longa e filtro de linha com proteção contra surtos.
+- [Beleza e cuidados](https://acheieamei.shop/categoria/beleza/): Achadinhos de beleza com milhares de avaliações: máscara de hidratação para cabelo ressecado e creme reparador para pele sensibilizada.
 
 ## Produtos
 
@@ -19,4 +40,4 @@
 
 ## Sobre
 
-- [Sobre e transparência](https://acheieamei.shop/sobre/): como escolhemos os produtos e como funcionam os links de afiliado.
+- [Sobre e transparência](https://acheieamei.shop/sobre/): como escolhemos os produtos, como escrevemos os guias e como funcionam os links de afiliado.
